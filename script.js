@@ -9,8 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const targetValue = isYearly 
         ? amount.getAttribute('data-yearly') 
         : amount.getAttribute('data-monthly');
-
-      // Subtle fade effect when switching pricing
       parent.style.opacity = '0';
       setTimeout(() => {
         amount.textContent = targetValue;
