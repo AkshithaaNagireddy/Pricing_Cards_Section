@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXORA - Pricing Plans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient background blobs to enhance the glassmorphism effect -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <div class="pricing-container">
+    <!-- Header Section -->
+    <header class="brand-header">
+      <h1 class="brand-title">NEXORA</h1>
+      <h2 class="brand-tagline">Build .Manage .Grow</h2>
+      <p class="brand-subtext">Flexible plans for every stage of your journey.</p>
+    </header>
+
+    <!-- Billing Switch Buttons -->
+    <div class="toggle-group">
+      <button class="toggle-btn active" id="monthlyBtn">Monthly</button>
+      <button class="toggle-btn" id="yearlyBtn">Yearly [Save 20% 🎉]</button>
+    </div>
+
+    <!-- Pricing Cards Grid -->
+    <div class="cards-grid">
+      
+      <!-- Starter Card -->
+      <div class="glass-card">
+        <h3 class="card-title">STARTER</h3>
+        <div class="price-box">
+          <span class="currency">₹</span><span class="amount" data-monthly="199" data-yearly="159">199</span><span class="period">/month</span>
+        </div>
+        <ul class="features-list">
+          <li class="check">✓ 5 Users</li>
+          <li class="check">✓ 5GB</li>
+          <li class="check">✓ Email Support</li>
+          <li class="cross">X Analytics</li>
+          <li class="cross">X Team Access</li>
+        </ul>
+        <button class="feature-btn">View All Features ↓</button>
+        <button class="action-btn">Choose Plan</button>
+      </div>
+
+      <!-- Professional Card (Most Popular) -->
+      <div class="glass-card popular">
+        <div class="popular-tag">⭐ MOST POPULAR</div>
+        <h3 class="card-title">PROFESSIONAL ⭐</h3>
+        <div class="price-box">
+          <span class="currency">₹</span><span class="amount" data-monthly="499" data-yearly="399">499</span><span class="period">/month</span>
+        </div>
+        <ul class="features-list">
+          <li class="check">✓ 20 Users</li>
+          <li class="check">✓ 20 GB</li>
+          <li class="check">✓ Priority Support</li>
+          <li class="check">✓ Analytics</li>
+          <li class="check">✓ Team Access</li>
+        </ul>
+        <button class="feature-btn">View All Features ↓</button>
+        <button class="action-btn highlight-btn">Get Started</button>
+      </div>
+
+      <!-- Business Card -->
+      <div class="glass-card">
+        <h3 class="card-title">BUSINESS</h3>
+        <div class="price-box">
+          <span class="currency">₹</span><span class="amount" data-monthly="899" data-yearly="719">899</span><span class="period">/month</span>
+        </div>
+        <ul class="features-list">
+          <li class="check">✓ Unlimited</li>
+          <li class="check">✓ 100 GB</li>
+          <li class="check">✓ 24/7 Support</li>
+          <li class="check">✓ Advanced Analytics</li>
+          <li class="check">✓ Team Management</li>
+        </ul>
+        <button class="feature-btn">View All Features ↓</button>
+        <button class="action-btn">Choose Plan</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
