@@ -28,6 +28,9 @@ This project presents a clean and interactive pricing tier component for **NEXOR
 
 ---
 
+Deployment : https://akshithaanagireddy.github.io/Pricing_Cards_Section/
+
+---
 ## 📁 File Structure
 
 ```text
